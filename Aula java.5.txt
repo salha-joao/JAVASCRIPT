@@ -1,0 +1,40 @@
+import java.util.Scanner;
+
+public class Programa {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Horas trabalhadas: ");
+        double horas = sc.nextDouble();
+        System.out.print("Valor por hora: ");
+        double valorHora = sc.nextDouble();
+        double salario = horas * valorHora;
+        System.out.print("Digite o saldo: ");
+        double saldo = sc.nextDouble();
+        System.out.print("Nota 1: ");
+        double nota1 = sc.nextDouble();
+        System.out.print("Nota 2: ");
+        double nota2 = sc.nextDouble();
+        double media = (nota1 + nota2) / 2;
+        System.out.print("Quantidade de alunos: ");
+        int qtd = sc.nextInt();
+        int aprovados = 0;
+        for (int i = 1; i <= qtd; i++) {
+            System.out.print("Média do aluno " + i + ": ");
+            double mediaAluno = sc.nextDouble();
+            if (mediaAluno >= 6) {
+                aprovados++;
+            }
+        }
+        System.out.println("\n--- RESULTADOS ---");
+        System.out.println("Salário: R$ " + salario);
+        if (saldo > 0)
+            System.out.println("Saldo Positivo");
+        else if (saldo < 0)
+            System.out.println("Saldo Negativo");
+        else
+            System.out.println("Saldo Zerado");
+        System.out.println("Média: " + media);
+        System.out.println("Alunos aprovados: " + aprovados);
+        sc.close();
+    }
+}

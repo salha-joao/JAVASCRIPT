@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner ler = new Scanner(System.in);
+
+        double salarioFixo, vendas, comissao, salarioTotal;
+
+        System.out.print("Salário fixo: ");
+        salarioFixo = ler.nextDouble();
+
+        System.out.print("Valor das vendas: ");
+        vendas = ler.nextDouble();
+
+        if (vendas <= 1500) {
+            comissao = vendas * 0.03;
+        } else {
+            comissao = (1500 * 0.03) + ((vendas - 1500) * 0.05);
+        }
+
+        salarioTotal = salarioFixo + comissao;
+
+        System.out.println("Salário total: R$ " + salarioTotal);
+
+        ler.close();
+    }
+}

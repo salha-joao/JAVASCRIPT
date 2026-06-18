@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner ler = new Scanner(System.in);
+        int numeroConta;
+        double saldo, debito, credito, saldoAtual;
+        System.out.print("Número da conta: ");
+        numeroConta = ler.nextInt();
+        System.out.print("Saldo: ");
+        saldo = ler.nextDouble();
+        System.out.print("Débito: ");
+        debito = ler.nextDouble();
+        System.out.print("Crédito: ");
+        credito = ler.nextDouble();
+        saldoAtual = saldo - debito + credito;
+        System.out.println("Saldo atual: " + saldoAtual);
+        if (saldoAtual >= 0) {
+            System.out.println("Saldo Positivo");
+        } else {
+            System.out.println("Saldo Negativo");
+        }
+        ler.close();
+    }
+}

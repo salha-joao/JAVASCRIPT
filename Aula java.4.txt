@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner ler = new Scanner(System.in);
+        int estoqueAtual, estoqueMaximo, estoqueMinimo;
+        double quantidadeMedia;
+        System.out.print("Quantidade atual em estoque: ");
+        estoqueAtual = ler.nextInt();
+        System.out.print("Quantidade máxima em estoque: ");
+        estoqueMaximo = ler.nextInt();
+        System.out.print("Quantidade mínima em estoque: ");
+        estoqueMinimo = ler.nextInt();
+        quantidadeMedia = (estoqueMaximo + estoqueMinimo) / 2.0;
+        System.out.println("Quantidade média: " + quantidadeMedia);
+        if (estoqueAtual >= quantidadeMedia) {
+            System.out.println("Não efetuar compra");
+        } else {
+            System.out.println("Efetuar compra");
+        }
+        ler.close();
+    }
+}
+}
